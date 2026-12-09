@@ -3,6 +3,11 @@
 İstanbul Kent Üniversitesi - Bilgisayar Mühendisliği  
 Sayısal Mantık Devreleri - Proje 1
 
+
+[**İnteraktif proje SUNUM**](https://uveystelli.github.io/otopark-yonlendirme-smt/)
+
+[**CircuitVerse proje bağlantısı**](https://circuitverse.org/users/495576/projects/sayisal-mantik-devreleri-otopark-yonlendirme-devresi-85081b60-1d61-4eae-969a-50c5be592941)
+
 ## Grup üyeleri
 
 - Uveys TELLİ
